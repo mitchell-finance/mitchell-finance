@@ -1,8 +1,8 @@
 # Stephen Mitchell
 
-I help finance teams check the figures they’ll rely on when systems change.
+I bring Finance Director experience to the systems and software I build. I lead finance migrations, clean and reconcile data, connect systems and integrate AI into everyday finance work. I build tools for billing, credit control, purchasing, payments, project costing, cash forecasting and management reporting.
 
-**Client delivery.** For a £30m construction business, I led the client-side migration from Xero to Business Central, reconciled costs by project and authorised finance cutover. My delivery work also includes a utilities billing changeover.
+**Client delivery.** My work includes finance systems migrations and a utilities billing changeover.
 
 **Independent telecoms demonstration — [Who can release the first bill after migration?](https://github.com/mitchell-finance/finance-ai-portfolio/blob/main/demos/first-bill/README.md)** I use one fictional UK account to explain why I’d hold a £450 trial bill, how I’d trace its circuits across two systems and how I’d stop a replayed £40 credit reaching the customer twice.
 
