@@ -1,6 +1,10 @@
 # Stephen Mitchell
 
-I build finance integrations and help UK teams use AI in day-to-day finance work. For a £30m construction business, I led the client-side migration from Xero to Business Central, reconciled costs by project and authorised finance cutover.
+I help finance teams check the figures they’ll rely on when systems change.
+
+**Client delivery.** For a £30m construction business, I led the client-side migration from Xero to Business Central, reconciled costs by project and authorised finance cutover. My delivery work also includes a utilities billing changeover.
+
+**Independent portfolio demonstration — [Checking the first bill after a systems change](https://github.com/mitchell-finance/finance-ai-portfolio/blob/main/demos/first-bill/README.md).** I use fictional telecoms data to show why I’d hold a correct £450 trial bill when the old system still has £150 queued.
 
 [Try my migration sign-off example](https://mitchell-finance.github.io/finance-ai-portfolio/demos/migration/). I use fictional records to show how two posting errors can leave every project total looking right.
 
