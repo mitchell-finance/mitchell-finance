@@ -4,9 +4,9 @@ I bring Finance Director experience to the systems and software I build. My work
 
 **Finance platform in development**
 
-When I design the platform, I start with the questions I’ve had to answer as a Finance Director. If you’d like a walkthrough, tell me which part of your finance process you’re interested in and I’ll show you what’s working today.
+My experience as a Finance Director shapes how I’m developing the platform. If there’s a report your team rebuilds each month or a check that still takes too long, bring it to a private walkthrough. I’ll show you what the platform can do today and we can discuss where it might fit your process.
 
-[Request a private demo](mailto:stephen@mitchellfinance.co.uk?subject=Finance%20platform%20demo)
+[Request a private demo](mailto:stephen@mitchellfinance.co.uk?subject=Finance%20platform%20demo&body=Hi%20Stephen%2C%0D%0A%0D%0AI%E2%80%99d%20like%20a%20private%20walkthrough%20of%20your%20finance%20platform.%20Could%20you%20suggest%20a%20couple%20of%20times%20that%20would%20work%3F%0D%0A%0D%0AMany%20thanks.)
 
 **Client delivery.** My work includes finance systems migrations and a utilities billing changeover. For a utilities contractor, I took four office staff and managers through costing a completed job. A colleague went on to cost jobs independently, and I checked their figures. [How I work with a team](https://github.com/mitchell-finance/finance-ai-portfolio#working-with-a-team).
 
