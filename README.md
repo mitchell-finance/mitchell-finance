@@ -1,8 +1,8 @@
 # Stephen Mitchell
 
-I bring Finance Director experience to the systems and software I build. I lead finance migrations, clean and reconcile data, connect systems and integrate AI into everyday finance work. I build tools for billing, credit control, purchasing, payments, project costing, cash forecasting and management reporting.
+I bring Finance Director experience to the systems and software I build. I’m currently building a finance platform. My work spans systems migration, data reconciliation, AI integration and software for billing, purchasing, credit control, project costing, cash forecasting and management reporting.
 
-**Client delivery.** My work includes finance systems migrations and a utilities billing changeover.
+**Client delivery.** My work includes finance systems migrations and a utilities billing changeover. For a utilities contractor, I took four office staff and managers through costing a completed job. A colleague went on to cost jobs independently, and I checked their figures. [How I work with a team](https://github.com/mitchell-finance/finance-ai-portfolio#working-with-a-team).
 
 ## Selected demonstrations
 
@@ -10,7 +10,7 @@ I use fictional records so you can follow the decision and check my workings.
 
 | Question | What you can inspect |
 | --- | --- |
-| [Can we afford an £18,000 purchase?](https://github.com/mitchell-finance/finance-ai-portfolio/blob/main/demos/finance-control/README.md) | The corrected management figures and the cash forecast before payroll. |
+| [Can we afford an £18,000 purchase?](https://mitchell-finance.github.io/finance-ai-portfolio/demos/finance-control/) | Change the collection week and purchase decision. See when cash first falls below the payroll buffer. |
 | [Who can release the first bill after migration?](https://github.com/mitchell-finance/finance-ai-portfolio/blob/main/demos/first-bill/README.md) | A £450 trial bill, a £150 charge still queued and the evidence Finance needs for release. |
 | [Which qualified leads need follow-up?](https://github.com/mitchell-finance/finance-ai-portfolio/blob/main/demos/lead-handoff/README.md) | A SQL reconciliation and two AI-drafted tasks for a human reviewer. |
 
