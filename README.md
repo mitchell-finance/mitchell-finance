@@ -1,6 +1,12 @@
 # Stephen Mitchell
 
-I bring Finance Director experience to the systems and software I build. I’m currently building a finance platform. My work spans systems migration, data reconciliation, AI integration and software for billing, purchasing, credit control, project costing, cash forecasting and management reporting.
+I bring Finance Director experience to the systems and software I build. My work spans systems migration, data reconciliation, AI integration and software for billing, purchasing, credit control, project costing, cash forecasting and management reporting.
+
+**Finance platform in development**
+
+I’m building a finance platform that draws on my experience as a Finance Director and software developer. If you’d like a walkthrough, tell me which part of your finance process you’re interested in and I’ll show you what’s working today.
+
+[Request a private demo](mailto:stephen@mitchellfinance.co.uk?subject=Finance%20platform%20demo)
 
 **Client delivery.** My work includes finance systems migrations and a utilities billing changeover. For a utilities contractor, I took four office staff and managers through costing a completed job. A colleague went on to cost jobs independently, and I checked their figures. [How I work with a team](https://github.com/mitchell-finance/finance-ai-portfolio#working-with-a-team).
 
