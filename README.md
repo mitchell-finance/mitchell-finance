@@ -4,7 +4,7 @@ I bring Finance Director experience to the systems and software I build. My work
 
 **Finance platform in development**
 
-I’m building a finance platform that draws on my experience as a Finance Director and software developer. If you’d like a walkthrough, tell me which part of your finance process you’re interested in and I’ll show you what’s working today.
+When I design the platform, I start with the questions I’ve had to answer as a Finance Director. If you’d like a walkthrough, tell me which part of your finance process you’re interested in and I’ll show you what’s working today.
 
 [Request a private demo](mailto:stephen@mitchellfinance.co.uk?subject=Finance%20platform%20demo)
 
